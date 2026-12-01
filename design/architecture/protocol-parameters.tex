@@ -48,7 +48,7 @@ Adding new protocol parameters to the Cardano Ledger \parencite{shelley-ledger-s
     \perasQuorumSafetyMargin{} & n.a. & \tauMargin & 0 to $1-\tauBase$ & $\checkmark$ \\
     \perasN{} & committee seats & $n$ & \numrange{500}{1000} & $\checkmark$ \\
     \\
-    \perasBootstrapRound{} & optional round no. & \Rboot & init to \texttt{SNothing} \\
+    \perasBootstrapRound{} & optional round no. & \Rboot & init to \texttt{SNothing} & $\checkmark$ \\
     \bottomrule
   \end{tabular}
   \caption{New Peras protocol parameters}\label{fig:protocol parameters}
@@ -103,7 +103,7 @@ Adding new protocol parameters to the Cardano Ledger \parencite{shelley-ledger-s
 %   Maximum size (in bytes) of Peras votes and certificates.
 
 \item[\perasBootstrapRound]
-  When Peras is enabled for the first time, nodes haven't seen a single certificate yet, neither by vote diffusion/cert diffusion, nor on-chain. It seems reasonable to assume that nodes start in a cooldown state; but voting rules that allow nodes to exit cooldown and start voting again assume the existence of a latest certificate seen on-chain, and use it as a sync point. However in the "initial cooldown" case, such a certificate doesn't exist yet. So it's unclear if these voting rules should trigger.
+  When Peras is enabled for the first time, nodes haven't seen a single certificate yet, neither by vote diffusion/cert diffusion, nor on-chain. It seems reasonable to assume that nodes start in a cooldown state; but voting rules that allow nodes to exit cooldown and start voting again assume the existence of a latest certificate seen on-chain, and use it as a sync point. However in the "initial cooldown" case, such a certificate doesn't exist yet. So the voting rules won't trigger.
 
   The role of this parameter is thus to serve as a fallback sync point to exit the "initial cooldown" when Peras is enabled for the first time.
 
