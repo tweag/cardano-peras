@@ -4,7 +4,7 @@ This is a short description of the Git/GitHub workflow for Peras-related changes
 
 ## Branches
 
-The development of Peras will largely take place in [`ouroboros-consensus`](github.com/IntersectMBO/ouroboros-consensus), but will also touch other repositories like [`ouroboros-network`](github.com/IntersectMBO/ouroboros-network), [`cardano-ledger`](github.com/IntersectMBO/cardano-ledger) and [`cardano-node`](github.com/IntersectMBO/cardano-node).
+The development of Peras will largely take place in [`ouroboros-consensus`](https://github.com/IntersectMBO/ouroboros-consensus), but will also touch other repositories like [`ouroboros-network`](https://github.com/IntersectMBO/ouroboros-network), [`cardano-ledger`](https://github.com/IntersectMBO/cardano-ledger) and [`cardano-node`](https://github.com/IntersectMBO/cardano-node).
 
 The goal is to merge all changes into the respective repositories _before_ Peras is complete (potentially gated behind feature flags, cf. [tweag/cardano-peras#96](https://github.com/tweag/cardano-peras/issues/96)). However, in order to decouple the Peras development from the timeliness of reviews by the maintainers of the respective repository, we will first merge our changes into `peras-staging` branches after review by the Peras team. These branches are based on top of a recent commit on the main branch or a release branch, depending on our needs.
 
